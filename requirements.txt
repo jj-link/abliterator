@@ -1,0 +1,9 @@
+transformers>=4.40.0,<4.50.0
+transformer_lens>=1.14.0
+einops>=0.7.0
+jaxtyping>=0.2.25
+datasets>=2.16.0
+tqdm>=4.66.0
+safetensors>=0.4.0
+accelerate>=0.25.0
+huggingface_hub>=0.20.0
